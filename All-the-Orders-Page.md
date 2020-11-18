@@ -1,1 +1,22 @@
-Welcome to Orders page
+## **Mobile Application**
+
+### 1. All the Orders page
+
+<img src="https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/App%20Loaded%20screen.jpeg" width="200" height="395"><br>
+
+The above image displays the UI of the app.
+
+`Designa and Implementation`
+
+> * List of all orders from the database is displayed in this activity.
+> * At a time only 100 records will be displayed in the recycler view.
+> * When the user scrolls to the end of the recycler view then the load more button will be displayed at the end. Clicking on the load more button will get another 50 records from the server.
+> * If the recycler view already has 100 records then the first 50 records will be deleted and then the retrieved 50 records will be added in the recycler view
+
+ The load more button is displayed as shown below.
+<img src="https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/Load%20more%20screen%20app.jpeg" width="200" height="395"><be>
+
+> * There is a favorite button in every record. Clicking on the favorite button in the record will add the record to the room. And those records will be displayed in the Favorites fragment. Deselecting it will delete the favorite record from the room database.
+
+
+

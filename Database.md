@@ -95,8 +95,8 @@ For this app ViewModel Class is used As Mediator(as suggested by documentation) 
 
 The screenshot as shown above is the login screen and we have two buttons in the screen which is the sign in and the sign up button
 
-<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/sigin_page.jpg" width="200" height="395"><br>
-[Login Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/sigin_page.jpg)
+<img src="https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/LogIn_screen.jpg" width="200" height="395"><br>
+[Login Screen](https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/LogIn_screen.jpg)
 
 `Design`
 
@@ -112,8 +112,8 @@ In the login screen, there are four components. One is for entering the username
 
 The screenshot as shown above is the sign up screen.
 
-<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/signUp_page.jpg" width="200" height="395"><br>
-[Sign Up Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/signUp_page.jpg)
+<img src="https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/sign_up_screen.jpg" width="200" height="395"><br>
+[Sign Up Screen](https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/sign_up_screen.jpg)
 
 `Design`
 

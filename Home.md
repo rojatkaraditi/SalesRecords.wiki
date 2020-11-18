@@ -1,1 +1,9 @@
-Welcome to the SalesRecords wiki!
+# SalesRecords
+
+For more Information on this repo goto [wiki](https://github.com/rojatkaraditi/SalesRecords/wiki)
+
+## **External Links**
+
+**_Youtube Video_**
+
+**2. Android Application Demo**

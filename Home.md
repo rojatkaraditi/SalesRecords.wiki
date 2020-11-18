@@ -5,5 +5,3 @@ For more Information on this repo goto [wiki](https://github.com/rojatkaraditi/S
 ## **External Links**
 
 **_Youtube Video_**
-
-**2. Android Application Demo**

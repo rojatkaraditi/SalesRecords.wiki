@@ -2,7 +2,7 @@
 
 We are using [Room](https://developer.android.com/jetpack/androidx/releases/room) for our on-device database.
 - In the below document "database" and "on-device database" are used interchangeably.
-### `Short description of Room`
+### `Short description for Room`
 - It is a layer over [SQLite](https://developer.android.com/training/data-storage/sqlite) database, Room help for use SQLite with less boilerplate.
 - Room helps us to create a small(but great functionalities) on-device database.
 - We can perform CRUD operations on the database using the room.

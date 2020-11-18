@@ -65,16 +65,8 @@ public interface OrderDAO {
 
 3. Third we need Database Class, which will provide you database instance on which we can query(using DAO). It is best practice to have one instance of Database in use for the whole app.
  - As suggested before there should be only one Database instance for the whole app, we are returning the same instance if it is present in the app.
+  ### Database Constructor
 ```
-@Database(entities = {Order.class}, version = 1, exportSchema = false)
-public abstract class RoomDataBase extends RoomDatabase {
-
-    private static final String TAG = "okay";
-
-    public abstract OrderDAO orderDAO();
-
-    private static RoomDataBase instance;
-
     static RoomDataBase getDatabase(final Context ctx){
         if (instance == null){
             synchronized (RoomDataBase.class){
@@ -91,14 +83,8 @@ public abstract class RoomDataBase extends RoomDatabase {
         return instance;
     }
 
-    private static RoomDatabase.Callback roomCallback =  new RoomDatabase.Callback(){
-        @Override
-        public void onOpen(@NonNull SupportSQLiteDatabase db) {
-            super.onOpen(db);
-            Log.d(TAG, "onOpen: Room database is opened");
-        }
-    };
-
-}
 ```
-
+## `Note: every query should not be performed on UI Thread`
+## Use of ViewModel
+This app also uses [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel), a class used for storing Data for Activity, and Activity can get Data back if gets destroyed for some reasons(like the rotation of device).<br>
+For this app ViewModel Class is used As Mediator(as suggested by documentation) between Room and Activities and Fragments.

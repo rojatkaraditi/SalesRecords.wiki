@@ -39,6 +39,14 @@ After sorting the page is displayed as shown.
 > * There is a favorite button in every record. Clicking on the favorite button in the record will add the record to the room. And those records will be displayed in the Favorites fragment. Deselecting it will delete the favorite record from the room database. These changes can be seen in the Favorites tab screen.
 > * There are sort by and filter by option available for all the records.
 
+### 3. Sort
+
 <img src="https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/filterex.jpeg" width="200" height="395"><be>
 
-An example of filtered screen after applying the filter is as shown above
+An example of sorted records screen after applying the filter is as shown above
+
+`Design and Implementation`
+
+> * User can sort by Item type, Order date, Units sold, total, Unit cost as shown in the below screenshot
+
+<img src="https://github.com/rojatkaraditi/SalesRecords/blob/master/Images/filtertype.jpeg" width="200" height="395"><be>

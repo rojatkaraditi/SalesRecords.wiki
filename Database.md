@@ -88,3 +88,41 @@ public interface OrderDAO {
 ## Use of ViewModel
 This app also uses [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel), a class used for storing Data for Activity, and Activity can get Data back if gets destroyed for some reasons(like the rotation of device).<br>
 For this app ViewModel Class is used As Mediator(as suggested by documentation) between Room and Activities and Fragments.
+
+## **Mobile Application**
+
+### 1. Login Screen
+
+The screenshot as shown above is the login screen and we have two buttons in the screen which is the sign in and the sign up button
+
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/sigin_page.jpg" width="200" height="395"><br>
+[Login Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/sigin_page.jpg)
+
+`Design`
+
+In the login screen, there are four components. One is for entering the username and the other is for entering the password. If the user clicks on the login button then the user will be logged in after checking the credentials. This screen has a signup component where the user will be redirected to the signup screen explained in the next section.
+
+`Implementation`
+
+> * The user can enter his/her username and password and login from this screen.
+> * Clicking on the signup button will redirect the user to the signup screen as shown in the screenshot below
+> * If the username and password are incorrect, then incorrect username and password error will be thrown.
+
+### 2. SignUp Screen
+
+The screenshot as shown above is the sign up screen.
+
+<img src="https://github.com/rojatkaraditi/UsersServer/blob/master/images/signUp_page.jpg" width="200" height="395"><br>
+[Sign Up Screen](https://github.com/rojatkaraditi/UsersServer/blob/master/images/signUp_page.jpg)
+
+`Design`
+
+In the sign-up screen, the user has to enter their details using which new user login will be created.
+
+`Implementation`
+
+1. Password length should be min 6 and max of 20 letters.
+2. The email id provide should be unique, if the user enters an id that already exists in the database then a "duplicate email id error" will be thrown. 
+
+When the user clicks on sign up then all the above validations will be done and if all the information is then the user information will be saved in the database and the user will be redirected to the users list page.
+
